@@ -7,6 +7,7 @@ echo "================================"
 echo "Build message: ${BUILD_MESSAGE}"
 
 echo "Building application..."
+echo "===adding another line to check if polling works==="
 
 sleep 2
 
